@@ -8,4 +8,5 @@ Nu heb ik lokaal de JSON files ingeladen met:
 ```import maincat from './nibud-subcat-dataset.json'```
 
 **Hieronder is het resultaat te zien als ik de twee import waardes console.log()**
-![array](https://i.gyazo.com/24539f7f17d52e46d0cfdf6f4ad9b850.png)
+![allebei de arrays](https://i.gyazo.com/e95cbce3c7a55500df59dd17780851d1.png)
+![eerste array](https://i.gyazo.com/24539f7f17d52e46d0cfdf6f4ad9b850.png)
