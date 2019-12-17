@@ -1,0 +1,9 @@
+# Ophalen van data
+Voor het ophalen van de data moet het Excel bestand eerst opgeslagen worden als CSV bestand. Dit bestand heb ik vervolgens proberen te converten naar een array met JavaScript alleen werkte rollup niet mee. Omdat dit mij te veel tijd en moeite koste. Om het te laten werken heb ik het CSV bestand omgezet naar JSON op [deze website](https://www.csvjson.com/csv2json). 
+
+Nu heb ik lokaal de JSON files ingeladen met:
+```import maincat from './nibud-maincat-dataset.json'``` 
+```import maincat from './nibud-subcat-dataset.json'```
+
+**Hieronder is het resultaat te zien als ik de twee import waardes console.log()**
+![array](https://i.gyazo.com/24539f7f17d52e46d0cfdf6f4ad9b850.png)
