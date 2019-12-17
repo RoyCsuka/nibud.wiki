@@ -4,7 +4,6 @@ Voor het ophalen van de data moet het Excel bestand eerst opgeslagen worden als 
 Nu heb ik lokaal de JSON files ingeladen met:
 
 ```import maincat from './nibud-maincat-dataset.json'```
-
 ```import maincat from './nibud-subcat-dataset.json'```
 
 **Hieronder is het resultaat te zien als ik de twee import waardes console.log()**
