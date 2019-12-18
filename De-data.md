@@ -12,6 +12,7 @@ Nu heb ik lokaal de JSON files ingeladen met:
 ![eerste array](https://i.gyazo.com/24539f7f17d52e46d0cfdf6f4ad9b850.png)
 
 # Hoofdcategorieën maken
+![eerste main categorie](https://i.gyazo.com/0958af1242d6f478788bac4e1636fa30.png)
 ![Cardsorting](https://i.gyazo.com/f9475727dd713f1e6fc61be21bc74d8b.jpg)
 **Hulp links:**
 http://bl.ocks.org/phoebebright/raw/3176159/
