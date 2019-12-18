@@ -10,3 +10,9 @@ Nu heb ik lokaal de JSON files ingeladen met:
 **Hieronder is het resultaat te zien als ik de twee import waardes console.log()**
 ![allebei de arrays](https://i.gyazo.com/e95cbce3c7a55500df59dd17780851d1.png)
 ![eerste array](https://i.gyazo.com/24539f7f17d52e46d0cfdf6f4ad9b850.png)
+
+# Hoofdcategorieën maken
+![Cardsorting](https://i.gyazo.com/f9475727dd713f1e6fc61be21bc74d8b.jpg)
+**Hulp links:**
+http://bl.ocks.org/phoebebright/raw/3176159/
+https://www.tjvantoll.com/2013/03/14/better-ways-of-comparing-a-javascript-string-to-multiple-values/
