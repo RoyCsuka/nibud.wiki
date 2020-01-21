@@ -17,3 +17,6 @@ Nu heb ik lokaal de JSON files ingeladen met:
 **Hulp links:**
 http://bl.ocks.org/phoebebright/raw/3176159/
 https://www.tjvantoll.com/2013/03/14/better-ways-of-comparing-a-javascript-string-to-multiple-values/
+
+# De kosten bereken per hoofdcategorie
+![Berekening kosten](https://i.gyazo.com/1475b07c044cfcb56f0747bac5677dc5.png)
