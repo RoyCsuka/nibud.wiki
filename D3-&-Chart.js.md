@@ -9,12 +9,15 @@ Om dit te berekenen heb ik .mean gebruikt binnen een loop. Deze functie zit lekk
 <details>
    <summary>Bekijk deze functie</summary>
 
+> Uitleg over mijn code is aangegeven met: "//".
+
 ```javascript
 // Een variabele die filtert en de waarde terug geeft in dit geval "kleding en schoenen". 
 let kledingenschoenen = d.values.filter(d => d.Post == "kleding en schoenen");
 // Ik loop door het bedrag van de variabele "kledingenschoenen" heen en met de "d3.mean" bereken ik het gemiddelde
 d3.mean(kledingEnSchoenen.map(d => d.Bedrag));
 ```
+</details>
 
 ### Nest()
 <details>
@@ -33,7 +36,9 @@ function groupMainData(source) {
 </details>
 
 Met deze geneste data krijg je de onderstaande resultaten te zien:
+
 ![geneste data](https://i.gyazo.com/27d10af3d33f5a90849d681dea903bbd.png)
+
 > Deze data komt ook weer terug als de gebruiker zijn huidige leefsituatie in moet vullen:
 
 ![uitwerking geneste data](https://raw.githubusercontent.com/RoyCsuka/assets/master/NIBUDkeyvaluedata.png)
@@ -46,6 +51,9 @@ Dit is een JavaScript library net zoals D3 en ik weet voor mezelf dat dit een be
 Als je kijkt naar de code van de library zul je zien dat het makkelijker leesbaar is dan D3:
 <details>
    <summary>Het creeeren van alleen de bar chart:</summary>
+
+
+> Uitleg over mijn code is aangegeven met: "//".
 
 ```javascript
     // Zero state bar chart & Settings of the bar chart -----------------
@@ -77,7 +85,9 @@ Als je kijkt naar de code van de library zul je zien dat het makkelijker leesbaa
 <details>
    <summary>Het toevoegen van de opties voor de bar chart</summary>
 Na het aanmaken van de bar chart met de bijhorende datasets kun je nog opties toevoegen. De onderstaande opties heb ik toegevoegd.
-> Er staat commentaar bij de code wat alles doet en dit is aangegeven met "//"
+
+
+> Uitleg over mijn code is aangegeven met: "//".
 
 ```javascript
         options: {
@@ -114,6 +124,7 @@ Na het aanmaken van de bar chart met de bijhorende datasets kun je nog opties to
             }
         }
 ```
+
 </details>
 
 ### Update functie
@@ -121,7 +132,9 @@ De update functie van Chart.js werkt ook erg fijn. Het enige wat je hoeft te doe
 
 <details>
    <summary>Bekijk de update</summary>
-> Er staat commentaar bij de code wat alles doet en dit is aangegeven met "//"
+
+
+> Alles voor deze tekens: "//" is uitleg over mijn code
 
 ```javascript
         // Vervang de twee datasets die al bestaan binnen de variabele "subCat"
